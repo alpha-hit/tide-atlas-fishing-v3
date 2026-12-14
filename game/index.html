@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDE ATLAS — 96 Fish · 8 Waters · One Button</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="logo">🗺️ TIDE <span>ATLAS</span></div>
+  <div class="stat" id="st-coins">🪙 0</div>
+  <div class="stat" id="st-gems">💎 0</div>
+  <div class="stat" id="st-level">⭐ Lv 1</div>
+  <div class="stat gold" id="st-album">📖 Album 0/96</div>
+  <div class="stat" id="st-waters">🌊 Waters 1/8</div>
+  <div class="stat" id="st-caught">🎣 Caught 0</div>
+  <div class="stat" id="st-combo">🔥 Combo ×1</div>
+  <button class="mini" id="btn-mute" title="Mute (M)">🔊</button>
+  <button class="mini" id="btn-reset" title="Reset save">↺</button>
+</header>
+
+<main id="layout">
+  <aside id="left">
+    <h2>🌊 8 WATERS</h2>
+    <div id="waters"></div>
+    <h2>📖 FISH ALBUM <span id="album-count"></span></h2>
+    <div id="album"></div>
+    <div id="album-note">Grey silhouettes are still out there. Legends hide in ABYSS casts.</div>
+  </aside>
+
+  <section id="stage">
+    <canvas id="cv" width="760" height="520"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="hint">HOLD the big button to charge your cast — release into DEEP or ABYSS water for rarer fish!</div>
+    <div id="meter-wrap" class="hidden"><div id="meter-label">POWER</div><div id="meter"><div id="meter-fill"></div><div class="zone" style="left:55%"></div><div class="zone" style="left:82%"></div></div></div>
+    <div id="controls">
+      <div id="baits"></div>
+      <button id="big">🎣 HOLD TO CAST</button>
+    </div>
+  </section>
+
+  <aside id="right">
+    <h2>📜 QUESTS</h2>
+    <div id="quests"></div>
+    <h2>🛠️ GEAR SHOP</h2>
+    <div id="gear"></div>
+    <h2>🏆 LEGENDS</h2>
+    <div id="legends"></div>
+  </aside>
+</main>
+<footer>SPACE / mouse / touch = hold to cast &amp; reel · tap on <b>!</b> to hook · 1–4 bait · M mute · progress auto-saves</footer>
+<div id="autotest" class="hidden"></div>
+<script src="game.js"></script>
+</body>
+</html>
